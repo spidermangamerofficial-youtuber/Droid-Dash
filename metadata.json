@@ -1,0 +1,6 @@
+{
+  "name": "Droid Dash",
+  "description": "A fast-paced 2D Android arcade action runner across an overclocked circuit-board skyline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
